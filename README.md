@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Kamal
 
-💻 **Cybersecurity Professional | Redteamer | Developer**
+💻 **Cybersecurity Professional | Red Teamer | Developer**
 
 🔍 Passionate about:
 - Red teaming, Offensive Security, and Exploit Research
